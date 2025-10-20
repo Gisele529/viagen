@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelDreams - Sua próxima aventura começa aqui</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">TravelDreams</div>
+            <button class="nav-toggle" aria-label="Abrir Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#destinos">Destinos</a></li>
+                <li><a href="#pacotes">Pacotes</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>Descubra o Mundo</h1>
+                <p>Experiências únicas e destinos inesquecíveis</p>
+                <a href="#destinos" class="cta-button">Explorar Destinos</a>
+            </div>
+        </section>
+
+        <section id="destinos" class="destinations">
+            <h2>Destinos Populares</h2>
+            <div class="destination-carousel">
+                <div class="destination-card">
+                    <img src="https://source.unsplash.com/600x400/?beach" alt="Praia paradisíaca">
+                    <div class="card-content">
+                        <h3>Praias Paradisíacas</h3>
+                        <p>Descubra o melhor do litoral</p>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="https://source.unsplash.com/600x400/?mountain" alt="Montanhas">
+                    <div class="card-content">
+                        <h3>Montanhas Majestosas</h3>
+                        <p>Aventuras nas alturas</p>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="https://source.unsplash.com/600x400/?city" alt="Cidade">
+                    <div class="card-content">
+                        <h3>Cidades Históricas</h3>
+                        <p>Culture e arquitetura</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pacotes" class="packages">
+            <h2>Pacotes em Destaque</h2>
+            <div class="package-grid">
+                <div class="package-card">
+                    <div class="package-details">
+                        <h3>Pacote Básico</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> 3 dias de hospedagem</li>
+                            <li><i class="fas fa-check"></i> Café da manhã</li>
+                            <li><i class="fas fa-check"></i> Tour guiado</li>
+                        </ul>
+                        <button class="package-button">Saiba Mais</button>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <div class="package-details">
+                        <h3>Pacote Premium</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> 7 dias de hospedagem</li>
+                            <li><i class="fas fa-check"></i> Pensão completa</li>
+                            <li><i class="fas fa-check"></i> Tours exclusivos</li>
+                        </ul>
+                        <button class="package-button">Saiba Mais</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="about">
+            <div class="about-content">
+                <h2>Sobre Nós</h2>
+                <p>Somos especialistas em criar experiências únicas de viagem. Nossa missão é tornar suas férias inesquecíveis com roteiros exclusivos e atendimento personalizado.</p>
+            </div>
+        </section>
+
+        <section id="contato" class="contact">
+            <h2>Entre em Contato</h2>
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="nome" name="nome" required placeholder="Seu nome">
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" required placeholder="Seu e-mail">
+                </div>
+                <div class="form-group">
+                    <textarea id="mensagem" name="mensagem" required placeholder="Sua mensagem"></textarea>
+                </div>
+                <button type="submit" class="submit-button">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>TravelDreams</h3>
+                <p>Sua agência de viagens online</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contato</h3>
+                <p>Email: contato@traveldreams.com</p>
+                <p>Tel: (11) 99999-9999</p>
+            </div>
+            <div class="footer-section">
+                <h3>Redes Sociais</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 TravelDreams. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
